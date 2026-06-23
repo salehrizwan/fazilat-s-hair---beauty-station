@@ -1,0 +1,6 @@
+{
+  "name": "Fazilat's Hair & Beauty Station",
+  "description": "A premium, luxurious website for Fazilat's Hair & Beauty Station in Lalamusa, Pakistan, showcasing elegant salon services, gallery, testimonials, and appointment bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
